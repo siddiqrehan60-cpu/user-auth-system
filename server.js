@@ -14,26 +14,27 @@ mongoose
   .catch((err) => console.log(err));
 
 
-// Home Route
+// HOME ROUTE
 app.get("/", (req, res) => {
   res.send("Backend is running 🚀");
 });
 
 
-// Profile Route
+// PROFILE ROUTE
 app.get("/profile", (req, res) => {
   res.json({
+    success: true,
     name: "Rehan",
     message: "Profile API working successfully"
   });
 });
 
 
-// Server Port
+// PORT
 const PORT = process.env.PORT || 5000;
 
 
-// Start Server
+// START SERVER
 app.listen(PORT, () => {
   console.log(`Server Running on ${PORT}`);
 });
